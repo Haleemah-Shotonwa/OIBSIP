@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7fb">
+  <title>Your dashboard | Northstar</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body data-page="dashboard">
+  <div class="dashboard-layout">
+    <header class="dashboard-header">
+      <a class="brand" href="dashboard.html" aria-label="Northstar dashboard">
+        <span class="brand-mark" aria-hidden="true">N</span>
+        <span>Northstar</span>
+      </a>
+      <button class="button button-secondary" id="logout-button" type="button">Sign out</button>
+    </header>
+    <main class="dashboard-main">
+      <section class="welcome-card" aria-labelledby="welcome-title">
+        <div class="welcome-icon" aria-hidden="true">✦</div>
+        <p class="eyebrow">YOUR DASHBOARD</p>
+        <h1 id="welcome-title">Welcome, <span id="dashboard-identity"></span>.</h1>
+        <p>You're signed in and all set. This page is only available while your session is active.</p>
+      </section>
+    </main>
+  </div>
+</body>
+
+</html>

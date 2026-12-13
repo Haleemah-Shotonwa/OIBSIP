@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7fb">
+  <title>Welcome | Northstar</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body data-page="auth">
+  <main class="auth-layout">
+    <section class="intro-panel" aria-label="About Northstar">
+      <a class="brand" href="index.html" aria-label="Northstar home">
+        <span class="brand-mark" aria-hidden="true">N</span>
+        <span>Northstar</span>
+      </a>
+      <div class="intro-copy">
+        <p class="eyebrow">YOUR SPACE, YOUR PACE</p>
+        <h1>A little more focus.<br>A lot more you.</h1>
+        <p class="intro-description">A calm place to sign in, find your space, and get on with what matters.</p>
+      </div>
+      <p class="intro-footer">A simpler way to get started.</p>
+    </section>
+
+    <section class="form-panel">
+      <div class="form-wrap">
+        <div class="mobile-brand">
+          <span class="brand-mark" aria-hidden="true">N</span>
+          <span>northstar</span>
+        </div>
+        <div class="form-heading">
+          <p class="eyebrow" id="form-eyebrow">WELCOME BACK</p>
+          <h2 id="form-title">Sign in to your account</h2>
+          <p class="form-subtitle" id="form-subtitle">Enter your details below to continue.</p>
+        </div>
+
+        <form id="login-form" class="auth-form">
+          <label for="login-identity">Username or email</label>
+          <input id="login-identity" name="identity" type="text" autocomplete="username" placeholder="you@example.com"
+            required>
+          <label for="login-password">Password</label>
+          <input id="login-password" name="password" type="password" autocomplete="current-password"
+            placeholder="Enter your password" required>
+          <p class="form-message" id="login-message" role="alert" aria-live="polite"></p>
+          <button class="button button-primary" type="submit">Sign in <span aria-hidden="true">→</span></button>
+        </form>
+
+        <form id="register-form" class="auth-form" hidden>
+          <label for="register-identity">Username or email</label>
+          <input id="register-identity" name="identity" type="text" autocomplete="username"
+            placeholder="Choose a username or enter your email" required>
+          <label for="register-password">Password</label>
+          <input id="register-password" name="password" type="password" autocomplete="new-password"
+            placeholder="At least 8 characters" minlength="8" required>
+          <p class="field-hint">Use at least 8 characters, including at least 1 number.</p>
+          <p class="form-message" id="register-message" role="alert" aria-live="polite"></p>
+          <button class="button button-primary" type="submit">Create account <span aria-hidden="true">→</span></button>
+        </form>
+
+        <p class="form-switch" id="login-switch">New to Northstar? <button type="button" class="text-button"
+            data-show="register">Create an account</button></p>
+        <p class="form-switch" id="register-switch" hidden>Already have an account? <button type="button"
+            class="text-button" data-show="login">Sign in</button></p>
+        <p class="security-note"><span aria-hidden="true">⌑</span> Your password is hashed before it is saved.</p>
+      </div>
+    </section>
+  </main>
+</body>
+
+</html>
